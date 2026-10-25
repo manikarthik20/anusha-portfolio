@@ -13,7 +13,7 @@ export const siteConfig = {
   techSubtitle: "Java · Spring Boot · Spring Security · LDAP · Microservices",
   experienceYears: "4 years 10 months",
   location: "India",
-  languages: ["Telugu", "English"],
+  languages: ["Telugu", "English", "Hindi"],
   email: "anushajagari@gmail.com",
   linkedin: "https://www.linkedin.com/in/anusha-jagari-b8b09a183/",
   resumeUrl: "/api/resume",
