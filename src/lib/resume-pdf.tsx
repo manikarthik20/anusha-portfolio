@@ -450,7 +450,7 @@ function JobBlock({ job }: { job: (typeof siteConfig.jobs)[number] }) {
 function buildSummaryLines(): string[] {
   const y = siteConfig.experienceYears;
   return [
-    `Java developer with ${y} years of experience delivering backend services with Java and Spring Boot for banking, identity, and enterprise systems.`,
+    `Java developer with ${y} of experience delivering backend services with Java and Spring Boot for banking, identity, and enterprise systems.`,
     "Implemented secure authentication and authorization patterns including RBAC, MFA, JWT, OAuth2, SAML, LDAP, and Redis-backed sessions.",
     "Contributed to Core Banking System account and transaction workflows, enterprise SSO, and integrations with Jira, Git, and Microsoft Teams.",
     "Collaborate with cross-functional teams to deliver reliable APIs, production features, and maintainable backend services.",

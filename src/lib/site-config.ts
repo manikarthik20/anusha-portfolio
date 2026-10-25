@@ -11,7 +11,7 @@ export const siteConfig = {
   tagline:
     "Dynamic, detail-oriented Java developer building secure banking and enterprise backends with Spring Boot, microservices, and strong collaboration across teams.",
   techSubtitle: "Java · Spring Boot · Spring Security · LDAP · Microservices",
-  experienceYears: "4+",
+  experienceYears: "4 years 10 months",
   location: "India",
   languages: ["Telugu", "English"],
   email: "anushajagari@gmail.com",
