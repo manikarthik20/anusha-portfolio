@@ -554,6 +554,17 @@ function ResumeBody() {
         <JobBlock key={`ats-${job.company}-${job.period}`} job={job} />
       ))}
 
+      <Text style={styles.sectionTitle}>Awards &amp; Recognition</Text>
+      {siteConfig.awards.map((award) => (
+        <View key={`${award.organization}-${award.title}-${award.date}`}>
+          <Text style={styles.eduDegree}>
+            {award.title} — {award.organization}
+          </Text>
+          <Text style={styles.eduMeta}>{award.date}</Text>
+          <Text style={styles.summaryLine}>{award.description}</Text>
+        </View>
+      ))}
+
       <Text style={styles.sectionTitle}>Projects</Text>
       {siteConfig.projects.map((p) => (
         <ProjectBlock

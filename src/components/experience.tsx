@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Landmark, Plug, ShieldCheck } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
@@ -54,6 +55,35 @@ export function Experience() {
             );
           })}
         </ul>
+
+        <div className="mt-16">
+          <h3 className="text-xl font-bold text-slate-900 dark:text-white">Awards &amp; recognition</h3>
+          {siteConfig.awards.map((award) => (
+            <article
+              key={`${award.organization}-${award.title}-${award.date}`}
+              className="mt-6 grid overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-md dark:border-slate-700 dark:bg-slate-900 md:grid-cols-[minmax(0,1fr)_280px]"
+            >
+              <div className="p-6 sm:p-8">
+                <p className="text-sm font-semibold uppercase tracking-widest text-violet-600 dark:text-violet-400">
+                  {award.date} · {award.organization}
+                </p>
+                <h4 className="mt-3 text-2xl font-bold text-slate-900 dark:text-white">{award.title}</h4>
+                <p className="mt-3 max-w-xl leading-relaxed text-slate-600 dark:text-slate-300">
+                  {award.description}
+                </p>
+              </div>
+              <div className="relative min-h-64 bg-slate-100 dark:bg-slate-800">
+                <Image
+                  src={award.image}
+                  alt={`${award.title} award presented to Anusha Jagari by ${award.organization}, ${award.date}`}
+                  fill
+                  sizes="(min-width: 768px) 280px, 100vw"
+                  className="object-cover object-center"
+                />
+              </div>
+            </article>
+          ))}
+        </div>
 
         <div className="mt-16 space-y-10">
           <h3 className="text-xl font-bold text-slate-900 dark:text-white">Roles</h3>

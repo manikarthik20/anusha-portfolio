@@ -11,7 +11,7 @@ export const siteConfig = {
   tagline:
     "Dynamic, detail-oriented Java developer building secure banking and enterprise backends with Spring Boot, microservices, and strong collaboration across teams.",
   techSubtitle: "Java · Spring Boot · Spring Security · LDAP · Microservices",
-  experienceYears: "4 years 10 months",
+  experienceYears: "4 years and 11 months",
   location: "India",
   languages: ["Telugu", "English", "Hindi"],
   email: "anushajagari@gmail.com",
@@ -25,7 +25,10 @@ export const siteConfig = {
     period: "",
   },
   skillCategories: [
-    { title: "Languages & web", items: ["Java", "JavaScript", "HTML", "CSS"] },
+    {
+      title: "Languages & web",
+      items: ["Java", "JavaScript", "React.js", "Next.js", "HTML", "CSS"],
+    },
     { title: "Spring & backend", items: ["Spring Boot", "Spring MVC", "Spring", "Microservices"] },
     { title: "Security & sessions", items: ["Spring Security", "JWT", "OAuth2", "SAML", "LDAP", "Redis sessions"] },
     { title: "Data stores", items: ["MySQL", "Redis", "RedisTemplate"] },
@@ -46,12 +49,13 @@ export const siteConfig = {
     {
       title: "Enterprise SSO & Session Platform",
       description:
-        "Designed and hardened authentication flows for enterprise users: session lifecycle, token validation, and Redis-backed storage for scale. Delivered SAML and OAuth2-based Single Sign-On for internal and external systems, with LDAP directory integration where required.",
-      tech: ["Spring Security", "OAuth2", "SAML", "LDAP", "Redis", "JWT"],
+        "Designed and hardened authentication flows for enterprise users: session lifecycle, token validation, and Redis-backed storage for scale. Delivered SAML and OAuth2-based Single Sign-On for internal and external systems, with LDAP directory integration where required. Also worked with React.js and Next.js, creating custom hooks and reusable components and using React hooks in the project.",
+      tech: ["Spring Security", "OAuth2", "SAML", "LDAP", "Redis", "JWT", "React.js", "Next.js"],
       resumeBullets: [
         "Built and maintained authentication, session management, and token validation services.",
         "Implemented Redis-backed session storage for scalable, low-latency session handling.",
         "Integrated SSO using SAML and OAuth2 across enterprise consumers.",
+        "Worked with React.js and Next.js to create custom hooks and reusable components, and used React hooks in the project.",
       ],
     },
     {
@@ -73,6 +77,16 @@ export const siteConfig = {
         "Shipped features for budget visibility, communication, and operational decision support.",
         "Extended modules for inventory, materials, and equipment to streamline distribution and tracking.",
       ],
+    },
+  ],
+  awards: [
+    {
+      title: "Star Performer",
+      organization: "Veefin",
+      date: "January 2026",
+      description:
+        "Recognized for dedicated performance and contributions toward Veefin’s vision.",
+      image: "/awards/star-performer-veefin.jpg",
     },
   ],
   jobs: [
