@@ -5,31 +5,27 @@ import { siteConfig } from "@/lib/site-config";
 
 const FONT = "Inter";
 
-const PAGE_MARGIN_H = 28;
-const GAP_SECTION = 8;
+const PAGE_MARGIN_H = 32;
+const GAP_SECTION = 5;
 
 const colors = {
   text: "#111827",
   muted: "#4b5563",
   accent: "#0b5f4e", // deep teal — section titles, headline
   accentBright: "#0d7a63", // brighter teal — dots, divider, tech
-  rail: "#cfe7df", // timeline rail (light)
   rule: "#E5E7EB",
-  projectBg: "#F9FAFB",
-  projectBorder: "#64748b",
-  projectsSectionBg: "#F3F4F6",
 };
 
 const styles = StyleSheet.create({
   page: {
-    paddingTop: 22,
-    paddingBottom: 24,
+    paddingTop: 24,
+    paddingBottom: 28,
     paddingHorizontal: PAGE_MARGIN_H,
     fontFamily: FONT,
-    fontSize: 10,
+    fontSize: 10.25,
     fontWeight: 400,
     color: colors.text,
-    lineHeight: 1.48,
+    lineHeight: 1.34,
   },
   headerBlock: {
     marginBottom: GAP_SECTION,
@@ -42,7 +38,7 @@ const styles = StyleSheet.create({
     borderRadius: 2,
   },
   name: {
-    fontSize: 19,
+    fontSize: 20,
     fontFamily: FONT,
     fontWeight: 700,
     color: colors.text,
@@ -50,131 +46,41 @@ const styles = StyleSheet.create({
     letterSpacing: 0.12,
   },
   headlineTitle: {
-    fontSize: 11,
+    fontSize: 10.5,
     fontFamily: FONT,
     fontWeight: 600,
     color: colors.accent,
     lineHeight: 1.4,
   },
-  columns: {
-    flexDirection: "row",
-    alignItems: "flex-start",
-  },
-  colLeft: {
-    width: "35%",
-    paddingRight: 8,
-    paddingLeft: 0,
-    borderRightWidth: 1,
-    borderRightColor: colors.rule,
-  },
-  colRight: {
-    width: "65%",
-    paddingLeft: 8,
-    paddingRight: 0,
-  },
-  /** Page 2: no repeated sidebar — projects + education use full content width */
-  colFull: {
-    width: "100%",
-    paddingLeft: 0,
-    paddingRight: 0,
-  },
-  sideSectionTitle: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.accent,
-    textTransform: "uppercase",
-    letterSpacing: 0.85,
-    marginBottom: 4,
-    marginTop: GAP_SECTION,
-  },
-  sideSectionTitleFirst: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.accent,
-    textTransform: "uppercase",
-    letterSpacing: 0.85,
-    marginBottom: 4,
-    marginTop: 0,
-  },
-  skillCategory: {
-    marginBottom: 4,
-  },
-  skillCatLabel: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.text,
-    marginBottom: 2,
-  },
-  skillCatValue: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 400,
-    color: colors.muted,
-    lineHeight: 1.45,
-  },
-  locationText: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 400,
-    color: colors.muted,
-    lineHeight: 1.45,
-  },
   sectionTitle: {
-    fontSize: 12,
+    fontSize: 10.5,
     fontFamily: FONT,
     fontWeight: 700,
     color: colors.accent,
     textTransform: "uppercase",
     letterSpacing: 0.85,
     marginTop: GAP_SECTION + 1,
-    marginBottom: 6,
-    paddingBottom: 4,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.rule,
-  },
-  sectionTitleFirst: {
-    fontSize: 12,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.accent,
-    textTransform: "uppercase",
-    letterSpacing: 0.85,
-    marginTop: 0,
-    marginBottom: 6,
-    paddingBottom: 4,
+    marginBottom: 4,
+    paddingBottom: 3,
     borderBottomWidth: 1,
     borderBottomColor: colors.rule,
   },
   summaryLine: {
-    fontSize: 10,
+    fontSize: 9.8,
     fontFamily: FONT,
     fontWeight: 400,
     color: colors.muted,
-    marginBottom: 6,
-    textAlign: "justify",
-    lineHeight: 1.5,
+    marginBottom: 3,
+    lineHeight: 1.3,
   },
-  jobHeader: {
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "flex-start",
-    marginTop: 0,
+  jobBlock: {
+    marginBottom: 5,
   },
   jobRole: {
     fontFamily: FONT,
     fontWeight: 700,
-    fontSize: 11,
-    maxWidth: "70%",
+    fontSize: 10.5,
     lineHeight: 1.35,
-  },
-  jobPeriod: {
-    fontSize: 9.5,
-    color: colors.muted,
-    fontFamily: FONT,
-    fontWeight: 600,
   },
   jobMeta: {
     fontSize: 9.5,
@@ -192,125 +98,25 @@ const styles = StyleSheet.create({
     fontWeight: 400,
     lineHeight: 1.4,
   },
-  bullet: {
-    flexDirection: "row",
-    marginTop: 2,
-    paddingRight: 2,
-  },
-  bulletChar: {
-    width: 11,
-    fontSize: 10,
-    color: colors.muted,
-    fontFamily: FONT,
-    fontWeight: 400,
-    lineHeight: 1.5,
-  },
   bulletText: {
-    flex: 1,
-    fontSize: 10,
+    fontSize: 9.8,
     fontFamily: FONT,
     fontWeight: 400,
     color: colors.muted,
-    textAlign: "justify",
-    lineHeight: 1.5,
-  },
-  projectBulletText: {
-    flex: 1,
-    fontSize: 10,
-    fontFamily: FONT,
-    fontWeight: 400,
-    color: colors.muted,
-    textAlign: "justify",
-    lineHeight: 1.52,
-  },
-  projectBulletChar: {
-    width: 12,
-    fontSize: 10,
-    color: colors.muted,
-    fontFamily: FONT,
-    fontWeight: 400,
-    lineHeight: 1.52,
-  },
-  /** Projects block (page 2) — type sizes align with page 1 body (10pt) */
-  projectsSectionUnbroken: {
-    marginTop: 0,
-    paddingVertical: 8,
-    paddingHorizontal: 10,
-    backgroundColor: colors.projectsSectionBg,
-    borderWidth: 1,
-    borderColor: colors.rule,
-    borderRadius: 3,
-  },
-  projectsSectionTitle: {
-    fontSize: 12.5,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.text,
-    textTransform: "uppercase",
-    letterSpacing: 0.9,
-    marginBottom: 8,
-    paddingBottom: 4,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.rule,
-  },
-  projectCard: {
-    marginTop: 6,
-    paddingVertical: 6,
-    paddingHorizontal: 8,
-    borderWidth: 1,
-    borderColor: colors.projectBorder,
-    backgroundColor: colors.projectBg,
-    borderRadius: 3,
-  },
-  projectCardFirst: {
-    marginTop: 0,
-    paddingVertical: 6,
-    paddingHorizontal: 8,
-    borderWidth: 1,
-    borderColor: colors.projectBorder,
-    backgroundColor: colors.projectBg,
-    borderRadius: 3,
-  },
-  projectTitle: {
-    fontFamily: FONT,
-    fontWeight: 700,
-    fontSize: 12,
-    color: colors.text,
-    marginBottom: 3,
     lineHeight: 1.3,
-  },
-  projectTech: {
-    fontSize: 10,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.accent,
-    marginBottom: 5,
-    lineHeight: 1.4,
-  },
-  /** Page 2 only — matches larger project text */
-  educationSectionTitle: {
-    fontSize: 12,
-    fontFamily: FONT,
-    fontWeight: 700,
-    color: colors.accent,
-    textTransform: "uppercase",
-    letterSpacing: 0.85,
-    marginTop: GAP_SECTION + 4,
-    marginBottom: 6,
-    paddingBottom: 3,
-    borderBottomWidth: 1,
-    borderBottomColor: colors.rule,
+    marginBottom: 1.5,
+    paddingLeft: 8,
   },
   eduDegree: {
     fontFamily: FONT,
     fontWeight: 700,
-    fontSize: 11,
+    fontSize: 10.2,
     marginTop: 3,
     color: colors.text,
     lineHeight: 1.35,
   },
   eduMeta: {
-    fontSize: 10,
+    fontSize: 9.8,
     fontFamily: FONT,
     fontWeight: 400,
     color: colors.muted,
@@ -346,103 +152,49 @@ const styles = StyleSheet.create({
   contactSep: {
     color: colors.muted,
   },
-  atsSkillRow: {
-    flexDirection: "row",
-    marginBottom: 2,
-  },
   atsSkillLabel: {
-    fontSize: 10,
+    fontSize: 9.6,
     fontFamily: FONT,
     fontWeight: 700,
     color: colors.text,
-    width: 92,
   },
   atsSkillValue: {
-    flex: 1,
-    fontSize: 10,
+    fontSize: 9.6,
     fontFamily: FONT,
     fontWeight: 400,
     color: colors.text,
-    lineHeight: 1.45,
-  },
-  atsProjectTitle: {
-    fontFamily: FONT,
-    fontWeight: 700,
-    fontSize: 11,
-    color: colors.text,
-    marginTop: 7,
-    lineHeight: 1.3,
-  },
-  atsProjectTech: {
-    fontSize: 9.5,
-    fontFamily: FONT,
-    fontWeight: 600,
-    color: colors.accentBright,
-    marginBottom: 2,
-    lineHeight: 1.4,
-  },
-  /** Timeline (design C): rail + dot gutter beside each role. */
-  tlRow: {
-    flexDirection: "row",
-    marginTop: 7,
-  },
-  tlGutter: {
-    width: 13,
-    alignItems: "center",
-  },
-  tlDot: {
-    width: 7,
-    height: 7,
-    borderRadius: 3.5,
-    backgroundColor: colors.accentBright,
-    marginTop: 3,
-  },
-  tlLine: {
-    width: 1.5,
-    flexGrow: 1,
-    backgroundColor: colors.rail,
-    marginTop: 2,
-  },
-  tlContent: {
-    flex: 1,
-    paddingLeft: 7,
+    lineHeight: 1.28,
   },
 });
 
-function Bullet({ children }: { children: string }) {
-  return (
-    <View style={styles.bullet}>
-      <Text style={styles.bulletChar}>•</Text>
-      <Text style={styles.bulletText}>{children}</Text>
-    </View>
-  );
+function resumeText(value: string): string {
+  return value.replace(/[–—]/g, "-");
 }
 
-/** One role as a timeline node: rail + dot in the gutter, content on the right. */
+function Bullet({ children }: { children: string }) {
+  return <Text style={styles.bulletText}>{`- ${resumeText(children)}`}</Text>;
+}
+
 function JobBlock({ job }: { job: (typeof siteConfig.jobs)[number] }) {
+  const awards = siteConfig.awards.filter((award) => award.organization === job.company);
+
   return (
-    <View style={styles.tlRow} wrap={false}>
-      <View style={styles.tlGutter}>
-        <View style={styles.tlDot} />
-        <View style={styles.tlLine} />
-      </View>
-      <View style={styles.tlContent}>
-        <View style={styles.jobHeader}>
-          <View>
-            <Text style={styles.jobRole}>{job.role}</Text>
-            <Text style={styles.jobMeta}>
-              {job.company} — {job.location}
-            </Text>
-            {"note" in job && typeof job.note === "string" && job.note ? (
-              <Text style={styles.jobNote}>{job.note}</Text>
-            ) : null}
-          </View>
-          <Text style={styles.jobPeriod}>{job.period}</Text>
-        </View>
-        {job.bullets.map((b) => (
-          <Bullet key={b}>{b}</Bullet>
-        ))}
-      </View>
+    <View style={styles.jobBlock} wrap={false}>
+      <Text style={styles.jobRole}>{resumeText(job.role)}</Text>
+      <Text style={styles.jobMeta}>
+        {resumeText(`${job.company} | ${job.location} | ${job.period}`)}
+      </Text>
+      {"note" in job && typeof job.note === "string" && job.note ? (
+        <Text style={styles.jobNote}>{resumeText(job.note)}</Text>
+      ) : null}
+      {job.bullets.map((b) => (
+        <Bullet key={b}>{b}</Bullet>
+      ))}
+      {awards.map((award) => (
+        <Bullet key={`${award.organization}-${award.title}-${award.date}`}>
+          {`${award.title} recognition (${award.date}): ${award.description}`}
+        </Bullet>
+      ))}
     </View>
   );
 }
@@ -450,10 +202,8 @@ function JobBlock({ job }: { job: (typeof siteConfig.jobs)[number] }) {
 function buildSummaryLines(): string[] {
   const y = siteConfig.experienceYears;
   return [
-    `Java backend developer with ${y} of experience building banking and enterprise applications with Java, Spring Boot, and microservices.`,
-    "Delivered Core Banking System workflows, authentication and authorization features (RBAC, MFA, JWT), enterprise SSO (OAuth2, SAML, LDAP), and Redis-backed sessions.",
-    "Built APIs integrating Jira, Git, and Microsoft Teams; also developed reusable React components and custom hooks for a Next.js application.",
-    "Recognized as a Veefin Star Performer in January 2026.",
+    `Java backend developer with ${y} of experience building banking and enterprise systems using Java, Spring Boot, microservices, and REST APIs.`,
+    "Delivered Core Banking workflows, secure authentication and SSO, Redis-backed sessions, and integrations with Jira, Git, and Microsoft Teams.",
   ];
 }
 
@@ -463,30 +213,9 @@ function PageFooter() {
       style={styles.footer}
       fixed
       render={({ pageNumber, totalPages }) =>
-        `${siteConfig.name} · Page ${pageNumber} of ${totalPages}`
+        `${siteConfig.name} - Page ${pageNumber} of ${totalPages}`
       }
     />
-  );
-}
-
-/** Single-column project block (no card box; shows all bullets). */
-function ProjectBlock({
-  title,
-  tech,
-  bullets,
-}: {
-  title: string;
-  tech: string;
-  bullets: readonly string[];
-}) {
-  return (
-    <View wrap={false}>
-      <Text style={styles.atsProjectTitle}>{title}</Text>
-      <Text style={styles.atsProjectTech}>{tech}</Text>
-      {bullets.map((line, i) => (
-        <Bullet key={`${title}-b-${i}`}>{line}</Bullet>
-      ))}
-    </View>
   );
 }
 
@@ -501,9 +230,8 @@ function ResumeBody() {
     <Page size="A4" style={styles.page}>
       <View style={styles.headerBlock}>
         <Text style={styles.name}>{siteConfig.name}</Text>
-        <Text style={styles.headlineTitle}>
-          {siteConfig.resumeHeadlineRole} ({siteConfig.resumeHeadlineStack})
-        </Text>
+        <Text style={styles.headlineTitle}>{siteConfig.resumeHeadlineRole}</Text>
+        <Text style={styles.atsContactLine}>{siteConfig.resumeHeadlineStack}</Text>
         <View style={styles.headerDivider} />
       </View>
 
@@ -543,10 +271,10 @@ function ResumeBody() {
 
       <Text style={styles.sectionTitle}>Skills</Text>
       {siteConfig.skillCategories.map((cat) => (
-        <View key={cat.title} style={styles.atsSkillRow}>
-          <Text style={styles.atsSkillLabel}>{cat.title}</Text>
-          <Text style={styles.atsSkillValue}>{cat.items.join(", ")}</Text>
-        </View>
+        <Text key={cat.title} style={styles.atsSkillValue}>
+          <Text style={styles.atsSkillLabel}>{cat.title}: </Text>
+          {cat.items.join(", ")}
+        </Text>
       ))}
 
       <Text style={styles.sectionTitle}>Experience</Text>
@@ -554,36 +282,15 @@ function ResumeBody() {
         <JobBlock key={`ats-${job.company}-${job.period}`} job={job} />
       ))}
 
-      <Text style={styles.sectionTitle}>Awards &amp; Recognition</Text>
-      {siteConfig.awards.map((award) => (
-        <View key={`${award.organization}-${award.title}-${award.date}`}>
-          <Text style={styles.eduDegree}>
-            {award.title} — {award.organization}
-          </Text>
-          <Text style={styles.eduMeta}>{award.date}</Text>
-          <Text style={styles.summaryLine}>{award.description}</Text>
-        </View>
-      ))}
-
-      <Text style={styles.sectionTitle}>Projects</Text>
-      {siteConfig.projects.map((p) => (
-        <ProjectBlock
-          key={p.title}
-          title={p.title}
-          tech={`Tech: ${p.tech.join(", ")}`}
-          bullets={p.resumeBullets}
-        />
-      ))}
-
       <Text style={styles.sectionTitle}>Education</Text>
-      <Text style={styles.eduDegree}>{siteConfig.education.degree}</Text>
-      <Text style={styles.eduMeta}>{siteConfig.education.institution}</Text>
+      <Text style={styles.eduDegree}>{resumeText(siteConfig.education.degree)}</Text>
+      <Text style={styles.eduMeta}>{resumeText(siteConfig.education.institution)}</Text>
       {siteConfig.education.period ? (
-        <Text style={styles.eduMeta}>{siteConfig.education.period}</Text>
+        <Text style={styles.eduMeta}>{resumeText(siteConfig.education.period)}</Text>
       ) : null}
 
       <Text style={styles.sectionTitle}>Languages</Text>
-      <Text style={styles.eduMeta}>{siteConfig.languages.join(" · ")}</Text>
+      <Text style={styles.eduMeta}>{siteConfig.languages.join(", ")}</Text>
 
       <PageFooter />
     </Page>
@@ -592,7 +299,7 @@ function ResumeBody() {
 
 /** Single-column modern resume — ATS-safe and recruiter-friendly (served at /api/resume). */
 export function ResumePdfDocument() {
-  const docTitle = `${siteConfig.name} — ${siteConfig.resumeHeadlineRole}`;
+  const docTitle = `${siteConfig.name} - ${siteConfig.resumeHeadlineRole}`;
   return (
     <Document title={docTitle} author={siteConfig.name} subject="Resume">
       <ResumeBody />

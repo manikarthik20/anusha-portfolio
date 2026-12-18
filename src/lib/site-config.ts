@@ -55,7 +55,7 @@ export const siteConfig = {
         "Built and maintained authentication, session management, and token validation services.",
         "Implemented Redis-backed session storage for scalable, low-latency session handling.",
         "Integrated SSO using SAML and OAuth2 across enterprise consumers.",
-        "Built reusable React components and custom hooks for the Next.js application, using React hooks to manage UI behavior.",
+        "Built reusable React components and custom hooks for the Enterprise SSO & Session Platform frontend in Next.js.",
       ],
     },
     {
@@ -110,6 +110,7 @@ export const siteConfig = {
         "Built authentication and session services for enterprise users, including session lifecycle management and token validation.",
         "Implemented Redis-backed session storage to support horizontally scalable session handling.",
         "Delivered enterprise SSO integrations using SAML and OAuth2, with LDAP directory integration.",
+        "Built reusable React components and custom hooks for the Enterprise SSO & Session Platform frontend in Next.js.",
       ],
     },
     {
