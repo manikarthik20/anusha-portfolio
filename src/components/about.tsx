@@ -11,7 +11,7 @@ export function About() {
           About me
         </h2>
         <p className="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-          Secure Java backends for banking and enterprise
+          Java backend development for banking and enterprise systems
         </p>
         <div className="mt-10 grid gap-8 lg:grid-cols-[1fr_280px] lg:items-start">
           <div className="prose prose-slate max-w-none dark:prose-invert">
@@ -21,12 +21,11 @@ export function About() {
               <strong className="text-slate-900 dark:text-white">
                 {siteConfig.experienceYears} 
               </strong>{" "}
-              of experience building and evolving web applications on{" "}
+              of experience building banking and enterprise applications with{" "}
               <strong className="text-slate-900 dark:text-white">Java</strong>,{" "}
               <strong className="text-slate-900 dark:text-white">Spring Boot</strong>, and{" "}
-              <strong className="text-slate-900 dark:text-white">microservices-style</strong> backends. I care about clear
-              service boundaries, testable code, and working closely with product and platform teams so releases stay
-              predictable.
+              <strong className="text-slate-900 dark:text-white">microservices</strong>. My focus is building secure,
+              maintainable backend services for real business workflows.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-slate-600 dark:text-slate-300">
               Recent work spans{" "}
@@ -35,7 +34,8 @@ export function About() {
               JWT, OAuth2, SAML, LDAP), and{" "}
               <strong className="text-slate-900 dark:text-white">Redis-backed session</strong> patterns for scale. I also
               enjoy integration-heavy problems—unifying data from tools like Jira, Git, and Microsoft Teams into coherent
-              APIs—and keeping compliance and audit expectations in mind from day one.
+              APIs. I also build frontend components and custom hooks with React.js and Next.js, and keep compliance and
+              audit expectations in mind from day one.
             </p>
           </div>
           <aside className="rounded-2xl border border-slate-200/80 bg-white p-6 shadow-lg shadow-slate-200/50 dark:border-slate-700 dark:bg-slate-900 dark:shadow-none">

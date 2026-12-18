@@ -11,10 +11,10 @@ export function Skills() {
           Skills
         </h2>
         <p className="mt-2 text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
-          Stack I use in production
+          Java backend and supporting skills
         </p>
         <p className="mt-3 max-w-2xl text-slate-600 dark:text-slate-400">
-          Core stack from banking, SSO, and integration projects—Java-first, with security and data layers front and center.
+          Java, Spring Boot, APIs, banking security, and session technologies, with React.js and Next.js experience.
         </p>
         <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {siteConfig.skillCategories.map((cat, index) => {

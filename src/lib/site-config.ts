@@ -1,16 +1,16 @@
 /** Update contact links and optional GitHub as needed. */
 export const siteConfig = {
   name: "Anusha Jagari",
-  role: "Java Developer",
-  resumeHeadlineRole: "Java Developer",
-  resumeHeadlineStack: "Java | Spring Boot | Microservices",
+  role: "Java Backend Developer",
+  resumeHeadlineRole: "Java Backend Developer",
+  resumeHeadlineStack: "Java | Spring Boot | Microservices | REST APIs",
   phone: "+91 95057 75302",
   /** Used for tel: links (digits with country code). */
   phoneTel: "+919505775302",
   githubUrl: "",
   tagline:
-    "Dynamic, detail-oriented Java developer building secure banking and enterprise backends with Spring Boot, microservices, and strong collaboration across teams.",
-  techSubtitle: "Java · Spring Boot · Spring Security · LDAP · Microservices",
+    "Java backend developer focused on secure banking and enterprise systems, including Core Banking modules, authentication, SSO, and Redis-backed sessions.",
+  techSubtitle: "Java · Spring Boot · REST APIs · Spring Security · Microservices",
   experienceYears: "4 years and 11 months",
   location: "India",
   languages: ["Telugu", "English", "Hindi"],
@@ -26,13 +26,13 @@ export const siteConfig = {
   },
   skillCategories: [
     {
-      title: "Languages & web",
-      items: ["Java", "JavaScript", "React.js", "Next.js", "HTML", "CSS"],
+      title: "Java & backend",
+      items: ["Java", "Spring Boot", "Spring MVC", "Spring", "Microservices", "REST APIs", "Maven"],
     },
-    { title: "Spring & backend", items: ["Spring Boot", "Spring MVC", "Spring", "Microservices"] },
-    { title: "Security & sessions", items: ["Spring Security", "JWT", "OAuth2", "SAML", "LDAP", "Redis sessions"] },
-    { title: "Data stores", items: ["MySQL", "Redis", "RedisTemplate"] },
-    { title: "Tools & delivery", items: ["Git", "GitHub", "Bitbucket", "Maven", "IntelliJ IDEA", "Eclipse", "STS"] },
+    { title: "Security & identity", items: ["Spring Security", "RBAC", "MFA", "JWT", "OAuth2", "SAML", "LDAP"] },
+    { title: "Data & sessions", items: ["MySQL", "Redis", "RedisTemplate", "Redis-backed sessions"] },
+    { title: "Frontend", items: ["JavaScript", "React.js", "Next.js", "HTML", "CSS"] },
+    { title: "Tools", items: ["Git", "GitHub", "Bitbucket", "IntelliJ IDEA", "Eclipse", "STS"] },
   ],
   projects: [
     {
@@ -49,13 +49,13 @@ export const siteConfig = {
     {
       title: "Enterprise SSO & Session Platform",
       description:
-        "Designed and hardened authentication flows for enterprise users: session lifecycle, token validation, and Redis-backed storage for scale. Delivered SAML and OAuth2-based Single Sign-On for internal and external systems, with LDAP directory integration where required. Also worked with React.js and Next.js, creating custom hooks and reusable components and using React hooks in the project.",
+        "Built enterprise authentication and session capabilities covering session lifecycle, token validation, and Redis-backed storage. Delivered SAML and OAuth2-based Single Sign-On with LDAP directory integration. On the Next.js frontend, built reusable React components and custom hooks and used React hooks in the application.",
       tech: ["Spring Security", "OAuth2", "SAML", "LDAP", "Redis", "JWT", "React.js", "Next.js"],
       resumeBullets: [
         "Built and maintained authentication, session management, and token validation services.",
         "Implemented Redis-backed session storage for scalable, low-latency session handling.",
         "Integrated SSO using SAML and OAuth2 across enterprise consumers.",
-        "Worked with React.js and Next.js to create custom hooks and reusable components, and used React hooks in the project.",
+        "Built reusable React components and custom hooks for the Next.js application, using React hooks to manage UI behavior.",
       ],
     },
     {
@@ -96,9 +96,9 @@ export const siteConfig = {
       role: "Java Developer",
       period: "Feb 2025 – Present",
       bullets: [
-        "Implement high-security patterns including RBAC and MFA for banking applications.",
-        "Integrate Core Banking System (CBS) with authentication services for secure, seamless financial operations.",
-        "Develop and enhance CBS modules: account management, transaction processing, and compliance workflows.",
+        "Develop Java and Spring Boot features for Core Banking System account, transaction, and compliance workflows.",
+        "Integrate CBS modules with authentication services to support secure access to banking operations.",
+        "Implement RBAC and MFA controls for banking applications.",
       ],
     },
     {
@@ -107,9 +107,9 @@ export const siteConfig = {
       role: "Java Developer",
       period: "Mar 2024 – Jan 2025",
       bullets: [
-        "Built and maintained backend services for user authentication, session management, and token validation.",
-        "Introduced Redis-based session storage for efficient, horizontally scalable sessions.",
-        "Designed and integrated SSO using SAML and OAuth2 for internal and external enterprise systems.",
+        "Built authentication and session services for enterprise users, including session lifecycle management and token validation.",
+        "Implemented Redis-backed session storage to support horizontally scalable session handling.",
+        "Delivered enterprise SSO integrations using SAML and OAuth2, with LDAP directory integration.",
       ],
     },
     {
@@ -118,8 +118,8 @@ export const siteConfig = {
       role: "Java Developer",
       period: "Jan 2023 – Mar 2024",
       bullets: [
-        "Delivered the integration module for Oneable, a user performance tracking system across apps and web.",
-        "Implemented APIs to ingest real-time data from Jira, Git, and Microsoft Teams (issues, tasks, meetings, commits).",
+        "Developed the Oneable activity-tracking integration module across application and web surfaces.",
+        "Built APIs to ingest real-time issues, tasks, meetings, and commits from Jira, Git, and Microsoft Teams.",
       ],
     },
     {
@@ -128,8 +128,8 @@ export const siteConfig = {
       role: "Java Developer",
       period: "Jan 2022 – Dec 2022",
       bullets: [
-        "Contributed to a Construction Management System improving budgeting, communication, and project decisions.",
-        "Developed features for daily operations, inventory, and materials/equipment management.",
+        "Developed Construction Management System features for budgeting and day-to-day project operations.",
+        "Extended inventory, materials, and equipment management features using Java, Spring, and MySQL.",
       ],
     },
   ],

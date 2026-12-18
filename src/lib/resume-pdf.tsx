@@ -450,10 +450,10 @@ function JobBlock({ job }: { job: (typeof siteConfig.jobs)[number] }) {
 function buildSummaryLines(): string[] {
   const y = siteConfig.experienceYears;
   return [
-    `Java developer with ${y} of experience delivering backend services with Java and Spring Boot for banking, identity, and enterprise systems.`,
-    "Implemented secure authentication and authorization patterns including RBAC, MFA, JWT, OAuth2, SAML, LDAP, and Redis-backed sessions.",
-    "Contributed to Core Banking System account and transaction workflows, enterprise SSO, and integrations with Jira, Git, and Microsoft Teams.",
-    "Collaborate with cross-functional teams to deliver reliable APIs, production features, and maintainable backend services.",
+    `Java backend developer with ${y} of experience building banking and enterprise applications with Java, Spring Boot, and microservices.`,
+    "Delivered Core Banking System workflows, authentication and authorization features (RBAC, MFA, JWT), enterprise SSO (OAuth2, SAML, LDAP), and Redis-backed sessions.",
+    "Built APIs integrating Jira, Git, and Microsoft Teams; also developed reusable React components and custom hooks for a Next.js application.",
+    "Recognized as a Veefin Star Performer in January 2026.",
   ];
 }
 
